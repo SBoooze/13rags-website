@@ -23,7 +23,7 @@ export default function Imprint() {
               Impressum
             </h2>
             <p className="mt-2 text-sm text-foreground/65">
-              Angaben gemäß § 5 TMG (Telemediengesetz)
+              Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
             </p>
             <div className="mt-4 space-y-1 text-base">
               <p>13 RAGS (GbR)</p>
@@ -37,13 +37,7 @@ export default function Imprint() {
                 <strong>Vertreten durch:</strong> Max Mustermann
               </p>
               <p>
-                <strong>Telefon:</strong> +49 (0) 3946 123456
-              </p>
-              <p>
                 <strong>E-Mail:</strong> 13ragsinq@gmail.com
-              </p>
-              <p>
-                <strong>USt-IdNr.:</strong> DE000000000 (Beispiel)
               </p>
             </div>
           </section>
@@ -106,25 +100,39 @@ export default function Imprint() {
               Musterstraße 13, 06484 Quedlinburg, Deutschland, E-Mail: 13ragsinq@gmail.com.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
-              2. Erhebung allgemeiner Informationen
+              2. Hosting und Server-Logfiles (GitHub Pages)
             </h3>
             <p className="mt-2">
-              Beim Aufruf unserer Website werden automatisch Informationen allgemeiner Natur
-              erfasst (Browsertyp, Betriebssystem, Referrer-URL, IP-Adresse, Zeitpunkt der
-              Anfrage). Diese Daten lassen keine Rückschlüsse auf Ihre Person zu und werden
-              ausschließlich zur technischen Bereitstellung der Website verarbeitet (Art. 6 Abs. 1
-              lit. f DSGVO).
+              Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub Inc., 88 Colin
+              P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website erfasst
+              GitHub automatisch technische Informationen in Server-Logfiles (insbesondere
+              IP-Adresse, Browsertyp, Betriebssystem, Referrer-URL und Zeitpunkt der Anfrage), um
+              die Website technisch bereitzustellen und ihre Sicherheit zu gewährleisten.
+              Rechtsgrundlage ist unser berechtigtes Interesse an einem zuverlässigen und sicheren
+              Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA
+              übertragen werden; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert
+              (Art. 45 DSGVO). Weitere Informationen finden Sie in der Datenschutzerklärung von
+              GitHub.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
               3. Cookies
             </h3>
             <p className="mt-2">
-              Diese Website verwendet ausschließlich technisch notwendige Cookies, die für den
-              Betrieb der Seite erforderlich sind. Eine Verwendung von Tracking- oder
-              Marketing-Cookies findet nicht statt.
+              Diese Website setzt keine Cookies und verwendet keine vergleichbaren Technologien
+              zur Speicherung von Informationen auf Ihrem Endgerät. Eine Verwendung von Tracking-
+              oder Marketing-Cookies findet nicht statt; ein Cookie-Banner ist daher nicht
+              erforderlich.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
-              4. Kontaktaufnahme
+              4. Schriftarten
+            </h3>
+            <p className="mt-2">
+              Die auf dieser Website verwendeten Schriftarten sind lokal eingebunden. Beim Aufruf
+              der Seite werden keine Verbindungen zu Servern von Google (Google Fonts) oder
+              anderen Schriftanbietern aufgebaut.
+            </p>
+            <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
+              5. Kontaktaufnahme
             </h3>
             <p className="mt-2">
               Bei Kontaktaufnahme per E-Mail werden Ihre Angaben zur Bearbeitung der Anfrage und
@@ -132,7 +140,7 @@ export default function Imprint() {
               Weitergabe an Dritte erfolgt nicht.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
-              5. Externe Dienste
+              6. Externe Dienste
             </h3>
             <p className="mt-2">
               Unsere Website verlinkt auf Drittanbieter wie Bandcamp, Spotify, YouTube und
@@ -140,7 +148,7 @@ export default function Imprint() {
               Anbieter.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
-              6. Ihre Rechte
+              7. Ihre Rechte
             </h3>
             <p className="mt-2">
               Sie haben jederzeit das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16),
@@ -149,7 +157,7 @@ export default function Imprint() {
               Aufsichtsbehörde eingereicht werden.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
-              7. Speicherdauer
+              8. Speicherdauer
             </h3>
             <p className="mt-2">
               Personenbezogene Daten werden nur so lange gespeichert, wie es für die jeweiligen
