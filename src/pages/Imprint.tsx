@@ -26,15 +26,15 @@ export default function Imprint() {
               Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
             </p>
             <div className="mt-4 space-y-1 text-base">
-              <p>13 RAGS (GbR)</p>
-              <p>c/o Max Mustermann</p>
-              <p>Musterstraße 13</p>
-              <p>06484 Quedlinburg</p>
+              <p>13 RAGS</p>
+              <p>c/o Sebastian Gerz</p>
+              <p>Turiner Str. 14</p>
+              <p>13347 Berlin</p>
               <p>Deutschland</p>
             </div>
             <div className="mt-4 space-y-1 text-base">
               <p>
-                <strong>Vertreten durch:</strong> Max Mustermann
+                <strong>Vertreten durch:</strong> Sebastian Gerz
               </p>
               <p>
                 <strong>E-Mail:</strong> 13ragsinq@gmail.com
@@ -48,8 +48,8 @@ export default function Imprint() {
             </h2>
             <p className="mt-2 text-sm text-foreground/65">nach § 18 Abs. 2 MStV</p>
             <div className="mt-4 space-y-1 text-base">
-              <p>Max Mustermann</p>
-              <p>Musterstraße 13, 06484 Quedlinburg</p>
+              <p>Sebastian Gerz</p>
+              <p>Turiner Str. 14, 13347 Berlin</p>
             </div>
           </section>
 
@@ -96,8 +96,8 @@ export default function Imprint() {
               1. Verantwortlicher
             </h3>
             <p className="mt-2">
-              Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist: Max Mustermann,
-              Musterstraße 13, 06484 Quedlinburg, Deutschland, E-Mail: 13ragsinq@gmail.com.
+              Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist: Sebastian Gerz,
+              Turiner Str. 14, 13347 Berlin, Deutschland, E-Mail: 13ragsinq@gmail.com.
             </p>
             <h3 className="mt-6 font-display text-lg uppercase tracking-[0.12em] text-primary">
               2. Hosting und Server-Logfiles (GitHub Pages)
@@ -167,7 +167,6 @@ export default function Imprint() {
 
           <p className="font-typewriter text-[10px] uppercase tracking-[0.3em] text-foreground/50">
             Stand: {new Date().toLocaleDateString("de-DE", { month: "long", year: "numeric" })} ·
-            Dummy-Angaben — vor Veröffentlichung durch reale Daten ersetzen.
           </p>
         </div>
       </div>
